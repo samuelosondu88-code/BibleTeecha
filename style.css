@@ -1,0 +1,307 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f5f7fb;
+    color:#222;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#1f3c88;
+    color:white;
+    padding:20px 0;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-icon{
+    font-size:40px;
+}
+
+.logo-area h1{
+    font-size:30px;
+}
+
+.logo-area p{
+    font-size:14px;
+    opacity:.9;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:38px;
+    color:#1f3c88;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#555;
+    font-size:17px;
+}
+
+/* =========================
+   SEARCH CARD
+========================= */
+
+.search-section{
+    margin-bottom:30px;
+}
+
+.search-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.search-card label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+.search-card input{
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+.search-card input:focus{
+    outline:none;
+    border-color:#1f3c88;
+}
+
+.search-card button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#1f3c88;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.search-card button:hover{
+    background:#162d66;
+}
+
+/* =========================
+   RESULTS
+========================= */
+
+.result-card{
+    background:white;
+    margin-bottom:25px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.07);
+}
+
+.result-card h3{
+    color:#1f3c88;
+    margin-bottom:15px;
+}
+
+.verse-reference{
+    font-weight:700;
+    margin-bottom:10px;
+    color:#1f3c88;
+}
+
+.verse-text{
+    font-size:18px;
+    font-style:italic;
+}
+
+/* =========================
+   CHAT
+========================= */
+
+.chat-card{
+    background:white;
+    margin-top:20px;
+    margin-bottom:40px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.07);
+}
+
+.chat-card h3{
+    color:#1f3c88;
+    margin-bottom:10px;
+}
+
+.chat-description{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.chat-messages{
+    height:400px;
+    overflow-y:auto;
+    border:1px solid #e5e5e5;
+    border-radius:12px;
+    padding:15px;
+    background:#fafafa;
+    margin-bottom:15px;
+}
+
+.user-message{
+    background:#1f3c88;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+    max-width:80%;
+    margin-left:auto;
+}
+
+.ai-message{
+    background:#eceff8;
+    color:#222;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:10px;
+    max-width:80%;
+}
+
+.chat-input-area{
+    display:flex;
+    gap:10px;
+}
+
+.chat-input-area input{
+    flex:1;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.chat-input-area button{
+    background:#1f3c88;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:14px 25px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.chat-input-area button:hover{
+    background:#162d66;
+}
+
+/* =========================
+   LOADING
+========================= */
+
+.loading{
+    text-align:center;
+    margin:30px 0;
+}
+
+.spinner{
+    width:60px;
+    height:60px;
+    border:6px solid #ddd;
+    border-top:6px solid #1f3c88;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+    margin:auto;
+    margin-bottom:15px;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#1f3c88;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+footer p{
+    margin-bottom:5px;
+}
+
+/* =========================
+   UTILITIES
+========================= */
+
+.hidden{
+    display:none;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .hero h2{
+        font-size:28px;
+    }
+
+    .chat-input-area{
+        flex-direction:column;
+    }
+
+    .chat-input-area button{
+        width:100%;
+    }
+
+    .logo-area{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}

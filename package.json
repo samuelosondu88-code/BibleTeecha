@@ -1,0 +1,16 @@
+{
+  "name": "bibleteecha",
+  "version": "1.0.0",
+  "description": "AI Powered Bible Study Assistant",
+  "main": "index.js",
+  "scripts": {
+    "start": "netlify dev",
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "openai": "^5.0.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^22.0.0"
+  }
+}

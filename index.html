@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BibleTeecha - Understand God's Word</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <div class="container">
+
+            <div class="logo-area">
+
+                <div class="logo-icon">
+                    📖
+                </div>
+
+                <div>
+                    <h1>BibleTeecha</h1>
+                    <p>Understand God's Word in Simple Language</p>
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+        <div class="container">
+
+            <h2>Discover the Meaning Behind Every Bible Verse</h2>
+
+            <p>
+                Search any Bible verse and receive a simple explanation,
+                original Greek/Hebrew insights, historical context,
+                practical application and AI-powered follow-up answers.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Search Section -->
+
+    <section class="search-section">
+
+        <div class="container">
+
+            <div class="search-card">
+
+                <label for="verseInput">
+                    Enter Bible Verse
+                </label>
+
+                <input
+                    type="text"
+                    id="verseInput"
+                    placeholder="Examples: John 3:16, Romans 8:28, Psalm 23:1"
+                >
+
+                <button id="explainBtn">
+                    Explain Verse
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Loading -->
+
+    <section class="container">
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Studying Scripture...</p>
+        </div>
+
+    </section>
+
+    <!-- Results -->
+
+    <section id="resultsSection" class="container hidden">
+
+        <!-- Verse -->
+
+        <div class="result-card">
+
+            <h3>📜 Bible Verse</h3>
+
+            <div id="verseReference" class="verse-reference">
+                -
+            </div>
+
+            <div id="verseText" class="verse-text">
+                -
+            </div>
+
+        </div>
+
+        <!-- Simple Meaning -->
+
+        <div class="result-card">
+
+            <h3>💡 Simple Meaning</h3>
+
+            <div id="simpleMeaning">
+                -
+            </div>
+
+        </div>
+
+        <!-- Original Language -->
+
+        <div class="result-card">
+
+            <h3>🌍 Original Language Insights</h3>
+
+            <div id="languageInsights">
+                -
+            </div>
+
+        </div>
+
+        <!-- Historical Context -->
+
+        <div class="result-card">
+
+            <h3>🏛 Historical Context</h3>
+
+            <div id="historicalContext">
+                -
+            </div>
+
+        </div>
+
+        <!-- Life Application -->
+
+        <div class="result-card">
+
+            <h3>✨ Life Application</h3>
+
+            <div id="lifeApplication">
+                -
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Ask About This Verse -->
+
+    <section id="chatSection" class="container hidden">
+
+        <div class="chat-card">
+
+            <h3>💬 Ask About This Verse</h3>
+
+            <p class="chat-description">
+                Ask follow-up questions about the selected Bible verse.
+            </p>
+
+            <div id="chatMessages" class="chat-messages">
+
+                <div class="ai-message">
+                    Hello 👋<br>
+                    After a verse has been explained,
+                    ask me anything about it.
+                </div>
+
+            </div>
+
+            <div class="chat-input-area">
+
+                <input
+                    type="text"
+                    id="questionInput"
+                    placeholder="Ask a question about this verse..."
+                >
+
+                <button id="askBtn">
+                    Ask
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+                BibleTeecha © 2026
+            </p>
+
+            <p>
+                AI-Powered Bible Study Assistant
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
